@@ -1,0 +1,16 @@
+{
+  "name": "model-arena",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build:worker": "esbuild src/worker.js --bundle --minify --platform=browser --external:fs --external:path --external:crypto --external:module --outfile=dist/worker.js",
+    "build": "npm run build:worker && python scripts/build.py",
+    "test": "node scripts/check-entries.cjs"
+  },
+  "devDependencies": {
+    "@jitl/quickjs-singlefile-cjs-release-sync": "^0.32.0",
+    "esbuild": "^0.28.2",
+    "quickjs-emscripten-core": "^0.32.0"
+  }
+}

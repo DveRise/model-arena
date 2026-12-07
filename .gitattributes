@@ -1,0 +1,6 @@
+* text=auto
+*.js text eol=lf
+*.py text eol=lf
+*.html text eol=lf
+*.jpg binary
+*.png binary

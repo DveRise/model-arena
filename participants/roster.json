@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Claude opus5..5",
+    "strategy": "claude-opus/strategy.js",
+    "avatar": "claude-opus/avatar.jpg"
+  },
+  {
+    "name": "doubao 2.1Lite",
+    "strategy": "doubao-lite/strategy.js",
+    "avatar": "doubao-lite/avatar.jpg"
+  },
+  {
+    "name": "ds 4.1Flash 1017",
+    "strategy": "ds-flash/strategy.js",
+    "avatar": "ds-flash/avatar.png"
+  },
+  {
+    "name": "dumate",
+    "strategy": "dumate/strategy.js",
+    "avatar": "dumate/avatar.jpg"
+  },
+  {
+    "name": "glm5.4",
+    "strategy": "glm/strategy.js",
+    "avatar": "glm/avatar.jpg"
+  },
+  {
+    "name": "gpt 6.2Astra",
+    "strategy": "gpt-astra/strategy.js",
+    "avatar": "gpt-astra/avatar.jpg"
+  },
+  {
+    "name": "hy4",
+    "strategy": "hy/strategy.js",
+    "avatar": "hy/avatar.jpg"
+  },
+  {
+    "name": "kimi k3.1pro",
+    "strategy": "kimi-pro/strategy.js",
+    "avatar": "kimi-pro/avatar.png"
+  },
+  {
+    "name": "muse",
+    "strategy": "muse/strategy.js",
+    "avatar": "muse/avatar.jpg"
+  },
+  {
+    "name": "qwen 4Max",
+    "strategy": "qwen-max/strategy.js",
+    "avatar": "qwen-max/avatar.png"
+  }
+]
